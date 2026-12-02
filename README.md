@@ -36,6 +36,6 @@ CS Foundations: Data Structures & Algorithms, System Design, Object-Oriented Des
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=grvd5678&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&text_color=94a3b8&icon_color=38bdf8" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=grvd5678&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=94a3b8" height="150" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=grvd5678&theme=transparent&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=94a3b8&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b" height="150" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=grvd5678&theme=transparent" height="150" alt="Top Languages" />
 </p>
