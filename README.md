@@ -9,6 +9,7 @@ B.Tech CSE '26 · **AWS Certified Cloud Practitioner (1000/1000)** · Open to Re
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-lfou.vercel.app/)
 [![NeetCode](https://img.shields.io/badge/NeetCode-FieryMithril106-1E293B?style=for-the-badge&logo=codeforces&logoColor=38BDF8)](https://neetcode.io/user/FieryMithril106)
 [![Email](https://img.shields.io/badge/Email-gouravdas350%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gouravdas350@gmail.com)
+[![Codolio](https://img.shields.io/badge/Codolio-grvd-F97316?style=for-the-badge&logo=leetcode&logoColor=white)](https://codolio.com/profile/grvd)
 
 </div>
 
